@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Pengaturan - Tarpesona Admin</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="d-flex" id="wrapper">
+        <div id="sidebar-wrapper"></div>
+
+        <div id="page-content-wrapper">
+            <nav class="navbar">
+                <div class="container-fluid">
+                    <button class="btn" id="menuToggle"><i class="fas fa-bars"></i></button>
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="dropdown notification-dropdown">
+                            <a href="#" class="text-light position-relative" data-bs-toggle="dropdown">
+                                <i class="fas fa-bell fs-5"></i>
+                                <span class="notification-badge" id="notificationCount">0</span>
+                            </a>
+                            <div class="dropdown-menu dropdown-menu-end">
+                                <div class="notification-header">Notifikasi</div>
+                                <div id="notificationList"><div class="notification-item">Tidak ada notifikasi</div></div>
+                            </div>
+                        </div>
+                        <div class="dropdown profile-dropdown">
+                            <a href="#" class="d-flex align-items-center text-light text-decoration-none dropdown-toggle" data-bs-toggle="dropdown">
+                                <img src="https://ui-avatars.com/api/?name=Admin&background=4F46E5&color=fff&rounded=true&bold=true" width="36" height="36" class="rounded-circle">
+                                <span class="ms-2 fw-medium" id="userNameDisplay">Admin</span>
+                                <i class="fas fa-chevron-down ms-2 small"></i>
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="profile.html"><i class="fas fa-user"></i> Profile</a></li>
+                                <li><a class="dropdown-item" href="settings.html"><i class="fas fa-cog"></i> Pengaturan</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item text-danger" href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="container-fluid px-4 py-4">
+                <div class="fade-in-up">
+                    <nav aria-label="breadcrumb" class="mb-4">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="dashboard.html">Dashboard</a></li>
+                            <li class="breadcrumb-item active">Pengaturan</li>
+                        </ol>
+                    </nav>
+                    
+                    <h3 class="fw-semibold mb-4">Pengaturan Website</h3>
+                    
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h5 class="mb-0">General Settings</h5>
+                                </div>
+                                <div class="card-body">
+                                    <form id="settingsForm">
+                                        <div class="mb-3">
+                                            <label class="form-label">Nama Website</label>
+                                            <input type="text" class="form-control" id="websiteName" value="Tarpesona Admin">
+                                        </div>
+                                        <div class="mb-3">
+                                            <label class="form-label">Meta Description</label>
+                                            <textarea class="form-control" rows="3">Sistem Manajemen Website Modern & Professional</textarea>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label class="form-label">Logo Preview</label>
+                                            <div class="d-flex align-items-center gap-3">
+                                                <div class="rounded-circle p-3" style="background: rgba(79, 70, 229, 0.1);">
+                                                    <i class="fas fa-gem fa-2x" style="color: #4F46E5;"></i>
+                                                </div>
+                                                <span class="fw-semibold">Tarpesona Admin</span>
+                                            </div>
+                                        </div>
+                                        <button type="submit" class="btn btn-primary">Simpan Pengaturan</button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h5 class="mb-0">Preferences</h5>
+                                </div>
+                                <div class="card-body">
+                                    <div class="mb-3">
+                                        <label class="form-label">Notifikasi</label>
+                                        <div class="form-check form-switch">
+                                            <input class="form-check-input" type="checkbox" id="emailNotification" checked>
+                                            <label class="form-check-label">Email Notifikasi</label>
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label">Auto Refresh</label>
+                                        <div class="form-check form-switch">
+                                            <input class="form-check-input" type="checkbox" id="autoRefresh">
+                                            <label class="form-check-label">Refresh otomatis setiap 5 menit</label>
+                                        </div>
+                                    </div>
+                                    <hr>
+                                    <h6 class="mb-3 fw-semibold">SEO Settings</h6>
+                                    <div class="mb-3">
+                                        <label class="form-label">Meta Title</label>
+                                        <input type="text" class="form-control" placeholder="Tarpesona Admin - Dashboard Modern">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label">Meta Keywords</label>
+                                        <input type="text" class="form-control" placeholder="admin, dashboard, tarpesona">
+                                    </div>
+                                    <button class="btn btn-outline-primary">Update SEO</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="watermark">Tarpesona © 2024</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

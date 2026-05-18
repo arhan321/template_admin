@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - Tarpesona Admin</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="d-flex" id="wrapper">
+        <div id="sidebar-wrapper"></div>
+
+        <div id="page-content-wrapper">
+            <nav class="navbar">
+                <div class="container-fluid">
+                    <button class="btn" id="menuToggle"><i class="fas fa-bars"></i></button>
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="dropdown notification-dropdown">
+                            <a href="#" class="text-light position-relative" data-bs-toggle="dropdown">
+                                <i class="fas fa-bell fs-5"></i>
+                                <span class="notification-badge" id="notificationCount">0</span>
+                            </a>
+                        </div>
+                        <div class="dropdown profile-dropdown">
+                            <a href="#" class="d-flex align-items-center text-light text-decoration-none dropdown-toggle" data-bs-toggle="dropdown">
+                                <img src="https://ui-avatars.com/api/?name=Admin&background=4F46E5&color=fff&rounded=true&bold=true" width="36" height="36" class="rounded-circle">
+                                <span class="ms-2 fw-medium" id="userNameDisplay">Admin</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="container-fluid px-4 py-4">
+                <div class="fade-in-up">
+                    <nav aria-label="breadcrumb" class="mb-4">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="dashboard.html">Dashboard</a></li>
+                            <li class="breadcrumb-item active">Profile</li>
+                        </ol>
+                    </nav>
+                    
+                    <div class="row">
+                        <div class="col-lg-4 mb-4">
+                            <div class="card text-center">
+                                <div class="card-body">
+                                    <img src="https://ui-avatars.com/api/?name=Admin+Tarpesona&background=4F46E5&color=fff&size=128&rounded=true&bold=true" width="100" height="100" class="rounded-circle mb-3">
+                                    <h5 class="mb-1" id="profileName">Admin Tarpesona</h5>
+                                    <p class="text-muted small" id="profileEmail">admin@tarpesona.com</p>
+                                    <span class="badge badge-primary">Administrator</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-8">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h5 class="mb-0">Edit Profile</h5>
+                                </div>
+                                <div class="card-body">
+                                    <form id="profileForm">
+                                        <div class="mb-3">
+                                            <label class="form-label">Nama Lengkap</label>
+                                            <input type="text" class="form-control" id="fullname" value="Admin Tarpesona">
+                                        </div>
+                                        <div class="mb-3">
+                                            <label class="form-label">Email</label>
+                                            <input type="email" class="form-control" id="email" value="admin@tarpesona.com">
+                                        </div>
+                                        <div class="mb-3">
+                                            <label class="form-label">Username</label>
+                                            <input type="text" class="form-control" id="username" value="admin">
+                                        </div>
+                                        <div class="mb-3">
+                                            <label class="form-label">Password Baru (kosongkan jika tidak diubah)</label>
+                                            <input type="password" class="form-control" id="newPassword" placeholder="Masukkan password baru">
+                                        </div>
+                                        <button type="submit" class="btn btn-primary">Simpan Perubahan</button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="watermark">Tarpesona © 2024</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
